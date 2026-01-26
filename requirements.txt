@@ -1,0 +1,4 @@
+#dependerbot test
+django==1.2
+requests==2.19.0
+flask==0.12
