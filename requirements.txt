@@ -1,4 +1,4 @@
 #dependerbot test
 django==1.2
 requests==2.32.5
-flask==0.12
+flask==3.1.3
